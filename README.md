@@ -84,4 +84,4 @@ seat, hovering, carrying the container, and spraying a field.
 
 ## License
 
-AGPL-3.0-or-later. Copyright Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright Chunkworks.

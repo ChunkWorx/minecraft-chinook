@@ -8,7 +8,7 @@ Run from the repository root:
 
 Everything it writes is committed; this script is the source of truth for those files. The shape is
 measured from public-domain references (devtools/art/reference/SOURCES.md); the model is original
-work. Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+work. Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -543,7 +543,7 @@ def unlock(recipe: str, tag: str) -> dict:
             "rewards": {"recipes": [recipe]}}
 
 
-# Heard 200 blocks off, fading evenly to nothing there (Rusty, 2026-10-22, on a friend's ask).
+# Heard 200 blocks off, fading evenly to nothing there (2026-10-22, on a friend's ask).
 SOUNDS_JSON = {"rotor": {"sounds": [{"name": "chinook:rotor", "attenuation_distance": 200}]}}
 LANG = {"vehicle.chinook.chinook": "Chinook"}
 
