@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT.parent / "tools/bbgen"))
-import bbgen  # noqa: E402  (the shared Blockbench writer: minecraft mods/tools/bbgen)
+import bbgen  # noqa: E402  (the shared Blockbench writer: chunkworx/tools/bbgen)
 import metric  # noqa: E402  (building it in metres, the shared way)
 
 ASSETS = ROOT / "src/main/resources/assets/chinook"
